@@ -40,7 +40,6 @@ Spatial screening and energy yield simulation for a ground-mounted fixed-tilt bi
 - **PVsyst Project & Variant Files:** [`pvsyst/Hoechstadt_A3_Bifacial_PV.PRJ`](pvsyst/Hoechstadt_A3_Bifacial_PV.PRJ) | [`pvsyst/Hoechstadt_A3_Bifacial_PV.VC2`](pvsyst/Hoechstadt_A3_Bifacial_PV.VC2)
 - **QGIS Site Screening Map:** [`Site_Screening/Site_Screening_Map.pdf`](Site_Screening/Site_Screening_Map.pdf)
 - **QGIS Project & Geopackage:** [`Site_Screening/site_screening.qgz`](Site_Screening/site_screening.qgz) | [`Site_Screening/site_screening.gpkg`](Site_Screening/site_screening.gpkg)
-- **Summary Metrics:** [`Site_Screening/site_metrics.csv`](Site_Screening/site_metrics.csv)
 - **Meteorological Input File:** [`Wearther_Data/Hoechstadt_A3_Corridor_PVGIS_API_TMY.MET`](Wearther_Data/Hoechstadt_A3_Corridor_PVGIS_API_TMY.MET)
 
 ## Technical Notes & Modeling Scope
