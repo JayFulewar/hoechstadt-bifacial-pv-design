@@ -36,7 +36,7 @@ Spatial screening and energy yield simulation for a ground-mounted fixed-tilt bi
 | **Loss Assumptions** | Optical & Array Losses | `1.0%` soiling, `-0.75%` module quality, `0.50%` LID, `2.00%` module mismatch, `1.50%` DC wiring loss at STC, `Uc = 20.0 W/m²·K` |
 
 ## Deliverables
-- **Full PVsyst Report:** [`report/Hoechstadt_15.65MWp_PVsyst_Report.pdf`](report/Hoechstadt_15.65MWp_PVsyst_Report.pdf)
+- **Full PVsyst Report:** [`report/Hoechstadt_15.65MWp_PVsyst_Report.pdf`](report/)
 - **QGIS Project & Parcel Layers:** [`qgis/hoechstadt_a3_site_screening.qgz`](qgis/hoechstadt_a3_site_screening.qgz)
 - **PVsyst Project Files:** [`pvsyst/`](pvsyst/)
 
