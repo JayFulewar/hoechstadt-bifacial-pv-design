@@ -2,7 +2,7 @@
 
 Spatial screening and energy yield simulation for a ground-mounted fixed-tilt bifacial PV power plant across two non-contiguous agricultural parcels adjacent to the A3 Autobahn corridor near Höchstadt an der Aisch, Bavaria, Germany (`49.7201° N, 10.8366° E`).
 
-![Site Screening Map](Site_Screening/site_screening_map.png)
+![Site Screening Map](Site_Screening/site_screening.jpeg)
 
 ## Engineering Workflow
 1. **GIS Site Screening (`Site_Screening/`):** Delineated the two parcels along the A3 corridor in QGIS, applied setback/exclusion buffers, and calculated net buildable area.
